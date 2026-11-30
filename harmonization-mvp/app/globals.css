@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; }
+body { margin: 0; background: #f5f7fa; color: #17202a; font-family: Arial, Helvetica, sans-serif; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+.container { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; }
+.topbar { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:24px; }
+.brand { font-size: 23px; font-weight: 750; letter-spacing: -.5px; }
+.subtle { color:#65717e; font-size:13px; }
+.panel { background:white; border:1px solid #e2e7ed; border-radius:14px; padding:20px; margin-bottom:18px; box-shadow:0 2px 8px rgba(20,35,50,.03); }
+.panel h2 { font-size:17px; margin:0 0 15px; }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.field { display:flex; flex-direction:column; gap:7px; }
+label { font-size:13px; font-weight:650; }
+input, select, textarea { width:100%; padding:10px 11px; border:1px solid #ccd5df; border-radius:8px; background:white; color:#17202a; }
+.metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.metric { background:#f7f9fb; border:1px solid #e8edf2; border-radius:10px; padding:14px; }
+.metric .value { font-size:25px; font-weight:750; margin-top:5px; }
+.case { border:1px solid #e1e7ed; border-radius:12px; padding:15px; margin-top:12px; }
+.casehead { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px; }
+.pill { font-size:11px; font-weight:700; background:#fff3d7; color:#805800; border-radius:99px; padding:5px 8px; }
+.btn { border:0; border-radius:9px; padding:11px 16px; font-weight:700; }
+.btn-primary { background:#176b55; color:white; }
+.btn-secondary { background:#eaf0f5; color:#23313f; }
+.btn:disabled { opacity:.45; cursor:not-allowed; }
+.actions { display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end; margin-top:18px; }
+.notice { padding:12px 14px; border-radius:9px; margin:12px 0; background:#eaf5ef; color:#155d42; font-size:14px; }
+.error { background:#fff0ef; color:#9a2c26; }
+table { border-collapse:collapse; width:100%; }
+th,td { text-align:left; padding:10px 8px; border-bottom:1px solid #edf0f3; font-size:13px; }
+th { color:#65717e; font-weight:700; }
+@media (max-width:700px) { .grid,.metrics { grid-template-columns:1fr; } .container { padding:18px 12px 40px; } .panel { padding:15px; } .topbar { align-items:flex-start; flex-direction:column; } }
